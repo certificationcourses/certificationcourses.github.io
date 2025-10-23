@@ -4,12 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <!-- ** SEO Meta Tags - MORE OPTIMIZED ** -->
+    <!-- SEO Meta Tags (Previously Optimized) -->
     <title>Professional Certification Courses | 2025 Catalog</title>
     <meta name="description" content="Your ultimate guide to finding and comparing professional certification courses. Explore top-rated online certificates in IT, Business, Data Science, and more to accelerate your career growth.">
     <meta name="keywords" content="certification courses, professional certificates, online certification, skill validation, career credentials, it certification, business analysis, project management certificate">
 
-    <!-- ** Structured Data (Schema Markup) for Rich Snippets ** -->
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Structured Data (Schema Markup) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -32,145 +37,204 @@
     }
     </script>
 
-    <!-- ** Styling - ENHANCED FOR UX & MOBILE-FIRST ** -->
+    <!-- ** CSS - NEW MODERN DESIGN ** -->
     <style>
         :root {
-            --primary-color: #0056b3;
+            --primary-color: #4A90E2; /* A sophisticated blue */
+            --primary-hover: #357ABD;
             --dark-text: #2c3e50;
-            --body-text: #333;
+            --body-text: #5a6a7a;
+            --light-bg: #f7f9fc;
+            --white: #ffffff;
+            --border-color: #e6e9ed;
         }
+        
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             line-height: 1.7;
             margin: 0;
-            padding: 20px;
-            background-color: #f8f9fa;
+            padding: 40px 20px;
+            background-color: var(--light-bg);
             color: var(--body-text);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
         }
-        .container {
-            max-width: 800px;
+        
+        .main-container {
+            max-width: 850px;
             width: 100%;
-            background-color: #fff;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            background-color: var(--white);
+            padding: 50px;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(44, 62, 80, 0.1);
             text-align: center;
         }
+        
         h1 {
             color: var(--dark-text);
-            font-size: 2.1em;
-            margin-bottom: 10px;
+            font-size: 2.8em;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 15px;
         }
-        p.intro {
-            font-size: 1.1em;
-            color: #555;
-            max-width: 650px;
-            margin: 0 auto 25px auto;
+        
+        .intro-text {
+            font-size: 1.2em;
+            max-width: 680px;
+            margin: 0 auto 40px auto;
         }
+        
         .section {
-            margin: 40px 0;
+            margin: 60px 0;
         }
+        
         h2 {
-            font-size: 1.6em;
+            font-size: 1.8em;
+            font-weight: 600;
             color: var(--dark-text);
-            margin-bottom: 25px;
-            border-bottom: 2px solid var(--primary-color);
-            display: inline-block;
-            padding-bottom: 5px;
+            margin-bottom: 30px;
         }
+        
         .categories-grid {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px;
-            justify-content: center;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
             text-align: left;
         }
+        
         .category-card {
-            background-color: #f8f9fa;
-            border: 1px solid #e9ecef;
-            border-radius: 8px;
-            padding: 20px;
-            flex-basis: 220px;
-            flex-grow: 1;
+            background-color: var(--white);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
+        
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(74, 144, 226, 0.1);
+        }
+
+        .card-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background-color: #eaf2fc;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+
+        .card-icon svg {
+            width: 24px;
+            height: 24px;
+            stroke: var(--primary-color);
+        }
+        
         .category-card h3 {
-            margin-top: 0;
-            color: var(--primary-color);
+            margin: 0 0 10px 0;
+            color: var(--dark-text);
+            font-weight: 600;
         }
+        
         .cta-button {
-            display: inline-block;
-            background-color: #28a745; /* Green for action */
-            color: #ffffff;
-            padding: 18px 35px;
-            font-size: 1.3em;
-            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(90deg, #4A90E2 0%, #54a0ff 100%);
+            color: var(--white);
+            padding: 18px 40px;
+            font-size: 1.2em;
+            font-weight: 600;
             text-decoration: none;
-            border-radius: 50px; /* Pill shape */
-            margin-top: 20px;
+            border-radius: 50px;
             transition: all 0.3s ease;
-            box-shadow: 0 4px 10px rgba(40, 167, 69, 0.4);
+            box-shadow: 0 5px 15px rgba(74, 144, 226, 0.4);
         }
+        
         .cta-button:hover {
-            background-color: #218838;
             transform: translateY(-3px);
-            box-shadow: 0 6px 15px rgba(40, 167, 69, 0.5);
+            box-shadow: 0 8px 20px rgba(74, 144, 226, 0.5);
         }
+
+        .cta-button svg {
+            transition: transform 0.3s ease;
+        }
+
+        .cta-button:hover svg {
+            transform: translateX(5px);
+        }
+        
         footer {
-            margin-top: 35px;
+            margin-top: 50px;
             font-size: 0.9em;
-            color: #777;
+            color: #95a5a6;
+            border-top: 1px solid var(--border-color);
+            padding-top: 30px;
         }
-        /* Media Query for larger screens */
-        @media (min-width: 768px) {
-            .container { padding: 40px; }
-            h1 { font-size: 2.8em; }
-            .intro { font-size: 1.2em; }
+        
+        @media (max-width: 768px) {
+            body { padding: 20px 15px; }
+            .main-container { padding: 30px; }
+            h1 { font-size: 2.2em; }
+            .intro-text { font-size: 1.1em; }
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
+    <div class="main-container">
         <header>
-            <h1>Your Gateway to Professional Certification Courses</h1>
-            <p class="intro">Unlock your career potential with industry-recognized credentials. This curated catalog is your starting point for finding the perfect certification to validate your skills and achieve your professional goals.</p>
+            <h1>Advance Your Career with a Professional Certificate</h1>
+            <p class="intro-text">Navigate the best online certification courses in one place. We provide a curated gateway to industry-recognized programs that validate your skills and make your profile stand out.</p>
         </header>
 
         <main>
-            <!-- ** NEW SECTION: Popular Categories - Adds Keyword Depth ** -->
             <section class="section">
-                <h2>Explore Popular Certification Fields</h2>
+                <h2>Explore Top Certification Fields</h2>
                 <div class="categories-grid">
                     <div class="category-card">
+                        <div class="card-icon">
+                            <!-- Icon: Code -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </div>
                         <h3>Information Technology</h3>
-                        <p>Certifications in cloud computing (AWS, Azure), cybersecurity, and IT support.</p>
+                        <p>Master cloud platforms, cybersecurity, and IT support essentials.</p>
                     </div>
                     <div class="category-card">
+                        <div class="card-icon">
+                           <!-- Icon: Briefcase -->
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                        </div>
                         <h3>Business & Management</h3>
-                        <p>Credentials in project management (PMP), data analytics, and digital marketing.</p>
+                        <p>Lead projects, analyze data, and master digital marketing.</p>
                     </div>
                     <div class="category-card">
+                        <div class="card-icon">
+                            <!-- Icon: Bar Chart -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"></line><line x1="18" y1="20" x2="18" y2="4"></line><line x1="6" y1="20" x2="6" y2="16"></line></svg>
+                        </div>
                         <h3>Data Science</h3>
-                        <p>Programs for machine learning, data engineering, and business intelligence.</p>
+                        <p>Learn machine learning, data engineering, and visualization.</p>
                     </div>
                 </div>
             </section>
 
-            <!-- ** PRIMARY CTA ** -->
             <section class="section">
-                <h2>Ready to Advance Your Career?</h2>
-                <a href="https://course-finder.pages.dev/" 
-                   class="cta-button" 
-                   target="_blank" 
-                   rel="noopener noreferrer" 
-                   title="Explore the full catalog of certification courses">
-                    View the Complete 2025 Catalog
+                <h2>Ready to Find Your Course?</h2>
+                <a href="https://course-finder.pages.dev/" class="cta-button" target="_blank" rel="noopener noreferrer" title="Explore the full catalog of certification courses">
+                    <span>Explore the Full Catalog</span>
+                    <!-- Icon: Arrow Right -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                 </a>
             </section>
         </main>
 
         <footer>
-            <p><strong>Affiliate Disclosure:</strong> To support this resource, we may earn a commission if you enroll in courses through links on our destination site. This is at no extra cost to you and helps us maintain our platform.</p>
+            <p><strong>Affiliate Disclosure:</strong> To support this resource, we may earn a commission when you enroll in courses through links on our destination site. This is at no extra cost to you and helps us maintain our platform.</p>
         </footer>
     </div>
 
